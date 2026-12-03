@@ -31,7 +31,7 @@ testing {
             testImplementation("com.fasterxml.jackson.datatype:jackson-datatype-jsr310:2.16.0")
             testImplementation("io.rest-assured:rest-assured:5.5.0")
         }
-        val test by getting(JvmTestSuite::class) {
+        val test = getByName<JvmTestSuite>("test") {
             useJUnitJupiter()
         }
         register<JvmTestSuite>("integrationTest") {

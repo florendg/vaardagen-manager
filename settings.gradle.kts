@@ -7,7 +7,7 @@
 
 rootProject.name = "vaardagen-manager"
 plugins {
-    id("org.gradle.toolchains.foojay-resolver-convention") version "0.7.0"
+    id("org.gradle.toolchains.foojay-resolver-convention") version "1.0.0"
 }
 
 include("api")
