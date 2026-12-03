@@ -13,3 +13,7 @@ minimumReleaseAgeExclude:
   - '@angular/platform-browser@22.0.3'
   - '@angular/router@22.0.3'
   - webpack@5.108.0
+pnpm:
+  overrides:
+    esbuild: '0.28.1'
+    vite@7.3.5>esbuild: '0.28.1'

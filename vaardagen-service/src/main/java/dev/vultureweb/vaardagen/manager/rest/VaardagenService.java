@@ -8,10 +8,12 @@ import jakarta.ws.rs.GET;
 import jakarta.ws.rs.POST;
 import jakarta.ws.rs.Path;
 import jakarta.ws.rs.Produces;
+import org.eclipse.microprofile.opentracing.Traced;
 
 import java.util.List;
 
 
+@Traced
 @Path("/vaardagen")
 public class VaardagenService implements CalculatorApi {
 
